@@ -1,0 +1,76 @@
+{
+  "valid": [
+    {
+      "name": "legacy_system_transfer",
+      "description": "Legacy message with a single 1.5 SOL System Program transfer.",
+      "message_base64": "AQABAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABERERERERERERERERERERERERERERERERERERERERERAQICAAEMAgAAAAAvaFkAAAAA"
+    },
+    {
+      "name": "legacy_mixed_roles_and_unknown_ix",
+      "description": "Legacy message with all four static account roles, a zero-lamport System transfer, and an unknown custom instruction.",
+      "message_base64": "AgECBQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQREREREREREREREREREREREREREREREREREREREREREQIDAgACDAIAAAAAAAAAAAAAAAQDAAECEAABAgMEBQYHCAkKCwwNDg8="
+    },
+    {
+      "name": "v0_lookup_and_large_lamports",
+      "description": "v0 message with one Address Lookup Table (1 writable, 2 readonly unresolved slots), an exact large-u64 System transfer to an unresolved lookup slot, and an unknown instruction.",
+      "message_base64": "gAEAAQIBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAERERERERERERERERERERERERERERERERERERERERERECAQIAAgwCAAAAewAIxaHYzPkBAgMECGMAAAAqAAAAAaqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqAQcCAwk="
+    },
+    {
+      "name": "legacy_system_transfer_trailing_data",
+      "description": "Legacy message with a System Program Transfer prefix followed by 2 trailing instruction bytes (decoded with trailing-byte warning).",
+      "message_base64": "AQABAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABERERERERERERERERERERERERERERERERERERERERERAQICAAEOAgAAAICy5g4AAAAAq80="
+    }
+  ],
+  "invalid": [
+    {
+      "name": "malformed_base64",
+      "expected_code": "malformed_base64",
+      "message_base64": "not!valid!base64!!!"
+    },
+    {
+      "name": "non_canonical_shortvec",
+      "expected_code": "non_canonical_shortvec",
+      "message_base64": "AQABgAA="
+    },
+    {
+      "name": "trailing_bytes",
+      "expected_code": "trailing_bytes",
+      "message_base64": "AQABAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABERERERERERERERERERERERERERERERERERERERERERAQICAAEMAgAAAAAvaFkAAAAAAA=="
+    },
+    {
+      "name": "invalid_account_index",
+      "expected_code": "invalid_account_index",
+      "message_base64": "AQABAwEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABERERERERERERERERERERERERERERERERERERERERERAQICAAkMAgAAAGQAAAAAAAAA"
+    },
+    {
+      "name": "program_id_from_lookup",
+      "expected_code": "program_id_from_lookup_not_allowed",
+      "message_base64": "gAEAAQIBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREREREREREREREREREREREBAgEAAAGqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqgEHAgMJ"
+    },
+    {
+      "name": "program_id_is_fee_payer",
+      "expected_code": "program_id_cannot_be_fee_payer",
+      "message_base64": "AQAAAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBEREREREREREREREREREREREREREREREREREREREREREBAAEAAA=="
+    },
+    {
+      "name": "zero_required_signatures",
+      "expected_code": "invalid_header",
+      "message_base64": "AAABAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBEREREREREREREREREREREREREREREREREREREREREREA"
+    },
+    {
+      "name": "readonly_fee_payer",
+      "expected_code": "invalid_header",
+      "message_base64": "AQEAAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBEREREREREREREREREREREREREREREREREREREREREREA"
+    },
+    {
+      "name": "unsupported_version",
+      "expected_code": "unsupported_message_version",
+      "message_base64": "gQEAAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBARERERERERERERERERERERERERERERERERERERERERERAA=="
+    },
+    {
+      "name": "full_signed_transaction",
+      "expected_code": "invalid_header",
+      "message_base64": "AVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVUBAAEDAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQECAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREREREREREREREREREREREBAgIAAQwCAAAAAC9oWQAAAAA="
+    }
+  ]
+}

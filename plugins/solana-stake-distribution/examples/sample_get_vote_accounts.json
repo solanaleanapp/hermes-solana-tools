@@ -1,0 +1,91 @@
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+    "current": [
+      {
+        "votePubkey": "Vote11111111111111111111111111111111111111A",
+        "nodePubkey": "Node11111111111111111111111111111111111111A",
+        "activatedStake": 12000000000000123,
+        "epochVoteAccount": true,
+        "commission": 5,
+        "lastVote": 310000100,
+        "rootSlot": 310000068
+      },
+      {
+        "votePubkey": "Vote11111111111111111111111111111111111111B",
+        "nodePubkey": "Node11111111111111111111111111111111111111A",
+        "activatedStake": 3000000000000007,
+        "epochVoteAccount": true,
+        "commission": 5,
+        "lastVote": 310000101,
+        "rootSlot": 310000069
+      },
+      {
+        "votePubkey": "Vote22222222222222222222222222222222222222A",
+        "nodePubkey": "Node22222222222222222222222222222222222222B",
+        "activatedStake": 11000000000000000,
+        "epochVoteAccount": true,
+        "commission": 7,
+        "lastVote": 310000099,
+        "rootSlot": 310000067
+      },
+      {
+        "votePubkey": "Vote33333333333333333333333333333333333333A",
+        "nodePubkey": "Node33333333333333333333333333333333333333C",
+        "activatedStake": 9500000000000000,
+        "epochVoteAccount": true,
+        "commission": 10,
+        "lastVote": 310000102,
+        "rootSlot": 310000070
+      },
+      {
+        "votePubkey": "Vote44444444444444444444444444444444444444A",
+        "nodePubkey": "Node44444444444444444444444444444444444444D",
+        "activatedStake": 8000000000000000,
+        "epochVoteAccount": true,
+        "commission": 8,
+        "lastVote": 310000098,
+        "rootSlot": 310000066
+      },
+      {
+        "votePubkey": "Vote55555555555555555555555555555555555555A",
+        "nodePubkey": "Node55555555555555555555555555555555555555E",
+        "activatedStake": 4500000000000000,
+        "epochVoteAccount": true,
+        "commission": 3,
+        "lastVote": 310000100,
+        "rootSlot": 310000068
+      },
+      {
+        "votePubkey": "Vote66666666666666666666666666666666666666A",
+        "nodePubkey": "Node66666666666666666666666666666666666666F",
+        "activatedStake": 0,
+        "epochVoteAccount": false,
+        "commission": 100,
+        "lastVote": 0,
+        "rootSlot": 0
+      }
+    ],
+    "delinquent": [
+      {
+        "votePubkey": "Vote55555555555555555555555555555555555555B",
+        "nodePubkey": "Node55555555555555555555555555555555555555E",
+        "activatedStake": 1500000000000000,
+        "epochVoteAccount": true,
+        "commission": 3,
+        "lastVote": 309998000,
+        "rootSlot": 309997960
+      },
+      {
+        "votePubkey": "Vote77777777777777777777777777777777777777A",
+        "nodePubkey": "Node77777777777777777777777777777777777777G",
+        "activatedStake": 2500000000000000,
+        "epochVoteAccount": true,
+        "commission": 10,
+        "lastVote": 309990000,
+        "rootSlot": 309989968
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+name: solana-stake-distribution
+version: "0.1.0"
+description: Summarize supplied Solana getVoteAccounts snapshots offline with exact integer lamports and 1/3 node-identity concentration metrics.
+author: solanaleanapp
+license: MIT
+homepage: https://github.com/solanaleanapp/hermes-solana-tools
+requires_hermes: ">=1.0.6"
+provides_tools:
+  - summarize_solana_stake_distribution
+provides_hooks: []
+provides_middleware: []
+requires_env: []
+tags:
+  - solana
+  - offline
+  - staking
+  - validator-analytics

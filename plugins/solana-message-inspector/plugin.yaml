@@ -1,0 +1,17 @@
+name: solana-message-inspector
+version: "0.1.0"
+description: Inspect serialized Solana legacy and v0 wire messages offline without private keys or network calls.
+author: solanaleanapp
+license: MIT
+homepage: https://github.com/solanaleanapp/hermes-solana-tools
+requires_hermes: ">=1.0.6"
+provides_tools:
+  - inspect_solana_message
+provides_hooks: []
+provides_middleware: []
+requires_env: []
+tags:
+  - solana
+  - offline
+  - developer-tools
+  - wire-format

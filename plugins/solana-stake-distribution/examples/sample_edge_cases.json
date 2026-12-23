@@ -1,0 +1,45 @@
+{
+  "current": [
+    {
+      "votePubkey": "VoteTieBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB1",
+      "nodePubkey": "NodeTieBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB1",
+      "activatedStake": 500000000000,
+      "commission": 5
+    },
+    {
+      "votePubkey": "VoteTieAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1",
+      "nodePubkey": "NodeTieAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA1",
+      "activatedStake": 500000000000,
+      "commission": 150
+    },
+    {
+      "votePubkey": "VoteDup111111111111111111111111111111111111",
+      "nodePubkey": "NodeDup111111111111111111111111111111111111",
+      "activatedStake": 200000000000,
+      "commission": 10
+    },
+    {
+      "votePubkey": "VoteBadNeg111111111111111111111111111111111",
+      "nodePubkey": "NodeBad111111111111111111111111111111111111",
+      "activatedStake": -100
+    },
+    {
+      "votePubkey": "VoteBadFloat1111111111111111111111111111111",
+      "nodePubkey": "NodeBad222222222222222222222222222222222222",
+      "activatedStake": 1234.5
+    }
+  ],
+  "delinquent": [
+    {
+      "votePubkey": "VoteDup111111111111111111111111111111111111",
+      "nodePubkey": "NodeDup111111111111111111111111111111111111",
+      "activatedStake": 200000000000,
+      "commission": 10
+    },
+    {
+      "votePubkey": "VoteBadBool11111111111111111111111111111111",
+      "nodePubkey": "NodeBad333333333333333333333333333333333333",
+      "activatedStake": true
+    }
+  ]
+}
